@@ -1,0 +1,123 @@
+{
+  "model": "RandomForest (Pipeline + GridSearchCV)",
+  "train_accuracy": 0.9912,
+  "validation_accuracy": 0.97,
+  "samples": 1000,
+  "feature_importance": {
+    "entropy": 0.157,
+    "repetition_score": 0.1016,
+    "symbol_diversity": 0.166,
+    "avg_token_length": 0.0661,
+    "text_length": 0.0961,
+    "unique_char_count": 0.0833,
+    "unique_ratio": 0.1853,
+    "whitespace_ratio": 0.0934,
+    "digit_ratio": 0.0039,
+    "alpha_ratio": 0.0436,
+    "punctuation_ratio": 0.0,
+    "line_count": 0.0036
+  },
+  "label_distribution": {
+    "rle": 250,
+    "huffman": 250,
+    "lzw": 250,
+    "lz78": 250
+  },
+  "confusion_matrix": {
+    "labels": [
+      "huffman",
+      "lz78",
+      "lzw",
+      "rle"
+    ],
+    "matrix": [
+      [
+        50,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        48,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        50,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        46
+      ]
+    ]
+  },
+  "training_features": [
+    "entropy",
+    "repetition_score",
+    "symbol_diversity",
+    "avg_token_length",
+    "text_length",
+    "unique_char_count",
+    "unique_ratio",
+    "whitespace_ratio",
+    "digit_ratio",
+    "alpha_ratio",
+    "punctuation_ratio",
+    "line_count"
+  ],
+  "class_count": 4,
+  "feature_count": 12,
+  "validation_samples": 200,
+  "train_samples": 800,
+  "best_params": {
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1,
+    "min_samples_split": 5,
+    "n_estimators": 200
+  },
+  "cross_validation": {
+    "folds": 5,
+    "scores": [
+      0.975,
+      0.9375,
+      0.9688,
+      0.975,
+      0.9812
+    ],
+    "mean": 0.9675,
+    "std": 0.0155
+  },
+  "classification_report": {
+    "huffman": {
+      "precision": 0.9259,
+      "recall": 1.0,
+      "f1-score": 0.9615,
+      "support": 50
+    },
+    "lz78": {
+      "precision": 1.0,
+      "recall": 0.96,
+      "f1-score": 0.9796,
+      "support": 50
+    },
+    "lzw": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 50
+    },
+    "rle": {
+      "precision": 0.9583,
+      "recall": 0.92,
+      "f1-score": 0.9388,
+      "support": 50
+    }
+  }
+}
